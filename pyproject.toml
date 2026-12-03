@@ -9,7 +9,7 @@ description = "Portfolio-grade FP&A budgeting, rolling forecast and scenario pla
 requires-python = ">=3.11"
 dependencies = [
   "numpy>=2.2,<3",
-  "pandas>=2.2,<3",
+  "pandas>=2.2,<4",
   "scikit-learn>=1.6,<2",
   "scipy>=1.14,<2",
 ]
